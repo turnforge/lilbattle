@@ -48,8 +48,8 @@ class MapDetailsPage {
         this.loadInitialState();
     }
     initializeComponents() {
-        const designIdInput = document.getElementById("designIdInput");
-        const designId = (designIdInput === null || designIdInput === void 0 ? void 0 : designIdInput.value.trim()) || null;
+        const mapIdInput = document.getElementById("mapIdInput");
+        const mapId = (mapIdInput === null || mapIdInput === void 0 ? void 0 : mapIdInput.value.trim()) || null;
         _ThemeManager__WEBPACK_IMPORTED_MODULE_0__.ThemeManager.init();
         this.modal = _Modal__WEBPACK_IMPORTED_MODULE_1__.Modal.init();
         this.toastManager = _ToastManager__WEBPACK_IMPORTED_MODULE_2__.ToastManager.init();
@@ -81,10 +81,10 @@ class MapDetailsPage {
     loadInitialState() {
         var _a;
         this.updateThemeButtonState();
-        const designIdInput = document.getElementById("designIdInput");
-        const designId = (designIdInput === null || designIdInput === void 0 ? void 0 : designIdInput.value.trim()) || null;
-        if (designId) {
-            this.currentMapId = designId;
+        const mapIdInput = document.getElementById("mapIdInput");
+        const mapId = (mapIdInput === null || mapIdInput === void 0 ? void 0 : mapIdInput.value.trim()) || null;
+        if (mapId) {
+            this.currentMapId = mapId;
             console.log(`Found Map ID: ${this.currentMapId}. Loading data...`);
             this.loadMapData(this.currentMapId);
         }
@@ -93,9 +93,9 @@ class MapDetailsPage {
             (_a = this.toastManager) === null || _a === void 0 ? void 0 : _a.showToast("Error", "Could not load document: Map ID missing.", "error");
         }
     }
-    loadMapData(designId) {
+    loadMapData(mapId) {
         return __awaiter(this, void 0, void 0, function* () {
-            console.log(`MapDetailsPage: Loading design ${designId}...`);
+            console.log(`MapDetailsPage: Loading map ${mapId}...`);
         });
     }
     handleThemeToggleClick() {
@@ -291,4 +291,4 @@ document.addEventListener('DOMContentLoaded', () => {
 /******/ })()
 ;
 });
-//# sourceMappingURL=MapDetailsPage.e23294565f43df84a02c.js.map
+//# sourceMappingURL=MapDetailsPage.0f11a6b1394e6ebe7c46.js.map

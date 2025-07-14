@@ -8,15 +8,15 @@ import (
 	protos "github.com/panyam/turnengine/games/weewar/gen/go/weewar/v1"
 )
 
-type MapDetailPage struct {
+type MapDetailsPage struct {
 	BasePage
 	Header Header
 	Map    *protos.Map
 	MapId  string
 }
 
-func (p *MapDetailPage) Load(r *http.Request, w http.ResponseWriter, vc *ViewContext) (err error, finished bool) {
-	p.MapId = r.PathValue("appItemId")
+func (p *MapDetailsPage) Load(r *http.Request, w http.ResponseWriter, vc *ViewContext) (err error, finished bool) {
+	p.MapId = r.PathValue("mapId")
 	if p.MapId == "" {
 		http.Error(w, "Map ID is required", http.StatusBadRequest)
 		return nil, true
@@ -59,6 +59,6 @@ func (p *MapDetailPage) Load(r *http.Request, w http.ResponseWriter, vc *ViewCon
 	return nil, false
 }
 
-func (p *MapDetailPage) Copy() View {
-	return &MapDetailPage{}
+func (p *MapDetailsPage) Copy() View {
+	return &MapDetailsPage{}
 }
