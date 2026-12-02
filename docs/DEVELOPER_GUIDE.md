@@ -246,8 +246,8 @@ make setup-hooks
 That runs `git config core.hooksPath .githooks`. From then on, every
 `git push` first runs:
 
-1. `go build` over the production package set (excludes `cmd/wasm`,
-   `cmd/repl`, `cmd/indexer`, and `tests/`).
+1. `go build` over the production package set (excludes `cmd/wasm`
+   and `tests/`).
 2. `go test` over the CI-covered Go packages.
 3. WASM build (`GOOS=js GOARCH=wasm`) — required because
    `web/wasmLoading.test.ts` loads the real binary.

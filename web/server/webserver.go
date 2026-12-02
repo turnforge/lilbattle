@@ -16,7 +16,3 @@ func (s *WebAppServer) Start(ctx context.Context, srvErr chan error, stopChan ch
 	lilbattleApp, _, _ := NewLilBattleApp(cm)
 	return s.StartWithHandler(ctx, lilbattleApp.Handler(), srvErr, stopChan)
 }
-
-type IndexerAppServer struct {
-	goal.WebAppServer
-}
