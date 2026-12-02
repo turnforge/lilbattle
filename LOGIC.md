@@ -170,4 +170,4 @@ Key fixes during testing:
 - `tests/*.go` - All test files updated to use Game methods directly
 
 ### Remaining Files to Fix
-All files have been updated for the Position migration. The `cmd/repl` package is deprecated and not maintained.
+All files have been updated for the Position migration.

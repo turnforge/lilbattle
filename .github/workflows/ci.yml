@@ -33,7 +33,7 @@ jobs:
           fi
 
       - name: Go build
-        run: go build $(go list ./... | grep -v -E 'cmd/(wasm|repl|indexer)|tests/')
+        run: go build $(go list ./... | grep -v -E 'cmd/wasm|tests/')
 
       - name: Go tests
         run: go test ./tests/... ./cmd/cli/... ./lib/... ./services/authz/... ./services/r2/... ./web/server/... ./web/assets/themes/...
